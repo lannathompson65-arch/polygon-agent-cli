@@ -17,6 +17,6 @@
     "@noble/hashes": "^1.7.2"
   },
   "devDependencies": {
-    "vitest": "3.1.4"
+    "vitest": "3.2.6"
   }
 }
